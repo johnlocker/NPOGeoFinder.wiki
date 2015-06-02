@@ -1,0 +1,16 @@
+***
+**01.06.2015** <br>
++ Working on the application idea. 
++ Discussing and thinking about possible problems and the project procedure plan.
++ Writing of the proposal.
++ Setting up of git.
+
+***
+<br>
+***
+**02.06.2015** <br>
++ Continue writing proposal. Refining answers and possible problems.
++ Set up of boiler code and programming framework.
++ Creating git environment (folder structure and wiki).
+
+***
