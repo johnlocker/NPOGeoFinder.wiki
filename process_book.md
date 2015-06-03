@@ -14,3 +14,12 @@
 + Creating git environment (folder structure and wiki).
 
 ***
+<br>
+***
+**03.06.2015** <br>
++ Creating a first draft of website (implementing a map)
++ Testing/Working with Google API
++ First experiences with NPO API
+
+***
+
