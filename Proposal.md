@@ -60,4 +60,17 @@ As I see it, the specified location has to match the location of the youtube vid
 found due to the exact machting constraint. With regard to my application, the location video matching should be based on approximaty and not on
 the exact location. The "tooltip" of the Youtube video search by location is nicely implemented. The "tooltip" shows a small preview of the video 
 that was found. With a click on the video preview, the actual video player in a extended tooltip is opened and the video is played. For my application a link to an 
-external source (e.g. "uitzendinggemist.nl") will be sufficient. 
+external source (e.g. "uitzendinggemist.nl") will be sufficient.
+
+
+# Design Document NPO GeoFinder
+#### (Programmeerproject Juni 2015)
+
+**Provide a list of classes and public methods (and their return types and/or arguments) that you’ve decided to implement**
+
+**Provide advanced sketches of UIs that clearly explain which features are connected to which underlying classes.**
+
+**Provide a list of APIs and frameworks that you will be using to provide functionality in your app.**
+
+
+**Provide a list of data sources, and database tables and fields (and their types) that you’ve decided to implement**
