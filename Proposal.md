@@ -63,10 +63,20 @@ that was found. With a click on the video preview, the actual video player in a 
 external source (e.g. "uitzendinggemist.nl") will be sufficient.
 
 
+***
+
+
 # Design Document NPO GeoFinder
 #### (Programmeerproject Juni 2015)
 
 **Provide a list of classes and public methods (and their return types and/or arguments) that you’ve decided to implement**
+
++ Location Geo Linking method:
+  - argument: location name (string)
+  - return type: geo location in latitude and longitude
+
++ 
+
 
 **Provide advanced sketches of UIs that clearly explain which features are connected to which underlying classes.**
 
