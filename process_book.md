@@ -22,4 +22,12 @@
 + First experiences with NPO API
 
 ***
+<br>
+***
+**04.06.2015** <br>
++ Working on design.md
++ Completion first non functional draft
++ flowdiagram
+
+***
 
