@@ -30,4 +30,12 @@
 + flowdiagram
 
 ***
+<br>
+***
+**05.06.2015** <br>
++ Working on design.md
++ Presentation
++ Implementing correct map borders
++ Experimenting with NPO API
 
+***
