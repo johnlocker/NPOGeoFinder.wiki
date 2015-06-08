@@ -39,3 +39,12 @@
 + Experimenting with NPO API
 
 ***
+<br>
+***
+**08.06.2015** <br>
++ Experimenting with NPO API (result: error message -> API is temporarily down)
++ Implementing NPO item object
++ Implementing marker objects and functions
++ Experimenting with marker tooltip
+
+***
