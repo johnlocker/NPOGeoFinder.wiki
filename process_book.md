@@ -53,7 +53,7 @@
 **09.06.2015** <br>
 + Experimenting with NPO API:
   - python test file (successful)
-  - resolve problem in Java Script code
+  - to do: resolve problem in Java Script code
 + Implementation marker tooltip
 
 ***
