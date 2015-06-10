@@ -57,4 +57,10 @@
 + Implementation marker tooltip
 
 ***
+<br>
+***
+**10.06.2015** <br>
++ Implementing connection NPO API
++ Experimenting with API search queries
 
+***
