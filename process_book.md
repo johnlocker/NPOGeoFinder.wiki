@@ -69,3 +69,23 @@
 
 
 ***
+<br>
+***
+**11.06.2015** <br>
++ Implementing API search queries
++ Realizing that there is problem with search queries:
+  - not possible to filter on location
+  - no search queries without keywords
++ Idea to use AT5 API, but later discarded because it takes to much time to make a new map and AT5 did not answer API token request
++ Continuing with NPO API, Email of Sicco (openstate.eu):
+  - none keyword search available within one **week**
+  - filter on location available later this **month**
++ New Approach: Searched location is keyword
++ Relatively few items with location:
+  - Few items with location are depicted in map
+  - items without location are listed next to map with information and link
++ Implementation NPO item objects
++ Implementation dynamic marker placement
+
+
+***
