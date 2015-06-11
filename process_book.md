@@ -62,7 +62,7 @@
 **10.06.2015** <br>
 + Implementing connection NPO API
 + Experimenting with API search queries
-+ Code review: 
++ Code review remarks (from ): 
   - code structure could be clearer
   - label callback functions clearly
   - put code in extra .js instead of index.html (was just for convenience)
