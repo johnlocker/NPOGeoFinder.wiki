@@ -77,7 +77,7 @@
   - not possible to filter on location
   - no search queries without keywords
 + Idea to use AT5 API, but later discarded because it takes to much time to make a new map and AT5 did not answer API token request
-+ Continuing with NPO API, Email of Sicco (openstate.eu):
++ Continuing with NPO API, Email from Sicco (openstate.eu):
   - none keyword search available within **one week**
   - filter on location available **later this month**
 + New Approach: Searched location is keyword
