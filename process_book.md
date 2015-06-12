@@ -89,3 +89,10 @@
 
 
 ***
+<br>
+***
+**12.06.2015** <br>
++ Presentation
++ Functionality list is done
+
+***
