@@ -96,3 +96,13 @@
 + Functionality list is done
 
 ***
+
+***
+
+<br>
+***
+**13.06.2015** <br>
++ Implementation toggle functionality list
++ Testing list
+
+***
