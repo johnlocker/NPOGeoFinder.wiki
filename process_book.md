@@ -96,11 +96,18 @@
 + Functionality list is done
 
 ***
-
 <br>
 ***
 **13.06.2015** <br>
 + Implementation toggle functionality list
 + Testing list
+
+***
+<br>
+***
+**14.06.2015** <br>
++ Implementation bulletin images list
++ Creating list images
++ Implementing pointer change
 
 ***
