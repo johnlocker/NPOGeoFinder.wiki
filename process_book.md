@@ -111,3 +111,10 @@
 + Implementing pointer change
 
 ***
+<br>
+***
+**15.06.2015** <br>
++ List scroll function and sublists done
++ Begin implementation filter function
+
+***
