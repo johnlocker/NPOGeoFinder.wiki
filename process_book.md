@@ -118,3 +118,15 @@
 + Begin implementation filter function
 
 ***
+<br>
+***
+**17.06.2015** <br>
++ Filter program functionality implemented
++ Code Review with Bobby
+	- split your code into functions 
+	- create several css and js files to "outsource" functionality 
+	- add search results
++ Search results added
++ Marker overlap problem solved
+
+***
