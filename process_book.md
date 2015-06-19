@@ -130,3 +130,19 @@
 + Marker overlap problem solved
 
 ***
+<br>
+***
+**18.06.2015** <br>
++ Filter program functionality date
++ Solving small bugs
+
+***
+<br>
+***
+**19.06.2015** <br>
++ Filter date Implementation
++ Solving small bugs
++ Presentation
++ Beta version done
+
+***
