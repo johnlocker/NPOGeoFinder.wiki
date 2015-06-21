@@ -146,3 +146,13 @@
 + Beta version done
 
 ***
+<br>
+***
+**21.06.2015** <br>
++ Restructure code into multiple files
++ Refactoring
++ Solved marker disappear issue
++ Solved filter immediately functional issue 
+
+
+***
