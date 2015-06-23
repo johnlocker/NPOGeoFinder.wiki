@@ -154,5 +154,20 @@
 + Solved marker disappear issue
 + Solved filter immediately functional issue 
 
+***
+<br>
+***
+**22.06.2015** <br>
++ Restructure code into multiple files
++ Refactoring
++ Started writing report
+
+***
+<br>
+***
+**23.06.2015** <br>
++ Styling and commenting of code
++ Restructuring 
++ Resolved date slider issues
 
 ***
