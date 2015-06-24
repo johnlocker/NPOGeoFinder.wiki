@@ -171,3 +171,13 @@
 + Resolved date slider issues
 
 ***
+<br>
+***
+**24.06.2015** <br>
++ Styling and commenting of code
++ Restructuring 
++ Small bug fixes
++ Writing the report
++ Small changes on introduction text
+
+***
