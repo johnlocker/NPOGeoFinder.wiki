@@ -179,5 +179,16 @@
 + Small bug fixes
 + Writing the report
 + Small changes on introduction text
++ Code review:
+	- structure good
+	- reduce variables in global scope as much as possible
+
+***
+<br>
+***
+**25.06.2015** <br>
++ Styling and commenting of code
++ Last bug fixes
++ Writing report
 
 ***
